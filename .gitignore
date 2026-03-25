@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.py[cod]
+*.log
+
+# Virtual Environment
+venv/
+ENV/
+env/
+*.egg-info/
+
+# VS Code
+.vscode/
+
+# JetBrains
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# YOLO / ML cache
+runs/
+weights/
+*.pt
+
+# Other temporary files
+*.tmp
+*.bak
